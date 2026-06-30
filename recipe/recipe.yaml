@@ -1,5 +1,5 @@
 context:
-  version: "0.89.0"
+  version: "0.91.3"
 
 package:
   name: hatchet-cli
@@ -7,11 +7,11 @@ package:
 
 source:
   - url: https://github.com/hatchet-dev/hatchet/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 2fd47e6271934e71c8cf75387f4cefe8d3fff8ecc49d7aab52562d931aa9f0c6
+    sha256: df47f33b8caa19946269180cc9e68e030b5936074564cabda7ac23d54811a4a7
     target_directory: src
 
 build:
-  number: 1
+  number: 0
   script:
     - cd src/cmd/hatchet-cli
     - go-licenses save . --save_path ../../../library_licenses --ignore github.com/mattn/go-localereader
